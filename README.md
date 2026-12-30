@@ -1,3 +1,5 @@
+You can click on the .zip file, go to the three dots on the top right corner and download it.
+
 Note: AI-generated mod. After exiting, press C or enter/exit a vehicle to restore foliage bending.
 
 Create smooth camera paths for your scenes.
